@@ -1,13 +1,11 @@
 
-The insights-magpie roll and the module and plugin it contains will collect and submit Insights data to Red Hat Insights.  It replaces the functionality of the current Insights data collector, redhat-access-insights.
+This page is to help people who know what Insights is, and would like to try insights-magpie, but need some help with their Ansible-foo.
 
-If you know what Red Hat Insights is and want to try out insights-magpie, but need some help with Ansible.
-
-As with any installation and use of Ansible you will have one _control_ machine, upon which you install Ansible, and one or more _managed nodes_ (that I will call _target_ machines from now on), which are managed by the control machine.  The insights-magpie role is run on a control machine, collects Insights data from one or more target machines, the data is submitted to the Insights server from the control machine.  
+As with any installation and use of Ansible you will have one _control_ machine, upon which you install Ansible, and one or more _managed nodes_ (that I will call _target_ machines from now on), which are managed by the control machine.  The insights-magpie role runs on the control machine, collects Insights data from one or more target machines, then the data is submitted to the Insights server from the control machine.  
 
 Your target machine(s) will need to be RHEL machines registered with Red Hat Insights.  They _do not_ need to have Ansible installed.
 
-Your control machine must have Ansible installed, as well as the insights-magpie role installed.
+Your control machine must have Ansible installed, as well as the insights-magpie role installed.  Instructions this below.  Your control machine _does not_ need to be a RHEL machine, and does not need to be registered with Insights.
 
 You can use a single machine as both control and target.
 
