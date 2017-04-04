@@ -1,4 +1,10 @@
 
+If you know what Red Hat Insights is and want to try out insights-magpie, but need some help with Ansible.
+
+
+
+
+
 The insights-magpie role is run on a control machine, and collects Insights data from one or more target machines.
  
 
@@ -21,5 +27,13 @@ The insights-magpie role is run on a control machine, and collects Insights data
 
   [Installing Ansible](http://docs.ansible.com/ansible/intro_installation.html)
 
-   
+## Installing and Using insights-magpie
+
+The insights-magpie roll is available here [https://galaxy.ansible.com/gavin-romig-koch/insights-magpie/](https://galaxy.ansible.com/gavin-romig-koch/insights-magpie/)
+
+To install the role, run this on your control machine:
+
+    ansible-galaxy install gavin-romig-koch.insights-magpie
+
+The README tab at that URL has documentation and example usage.
 
