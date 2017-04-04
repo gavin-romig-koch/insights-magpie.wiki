@@ -28,8 +28,10 @@ General and Complete installation instructions can be found on the Ansible Web s
 
 But if you are installing on RHEL using EPEL, the following, cribbed from (https://developers.redhat.com/blog/2016/08/15/install-ansible-on-rhel/) and the Ansible site, may be quicker:
 
-##### Set up connection to EPEL:
+##### Set up connection to EPEL (RHEL 6 or RHEL 7):
  
+    yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
+
     yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 
 ##### Install ansible RPM
@@ -43,7 +45,7 @@ But if you are installing on RHEL using EPEL, the following, cribbed from (https
  
 Ansible will only allow you to control machines listed in its inventory.  By default that inventory is stored in /etc/ansible/hosts.  For each target machine, execute the following to add it to the inventory (replacing myhost.example.com with the hostname):
 
-    echo "myhost.example.com ansible_user=root" >>/etc/ansible/hosts
+    echo "target.example.com ansible_user=root" >>/etc/ansible/hosts
 
 The 'ansible_user=root' is needed if you are running ansible on the control machine as a non-root user.  It tells ansible, when connecting to this machine, log in as "root", rather than logging in as the user running ansible.
 
