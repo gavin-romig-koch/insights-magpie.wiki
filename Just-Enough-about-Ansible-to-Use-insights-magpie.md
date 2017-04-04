@@ -7,7 +7,7 @@ Your target machine(s) will need to be RHEL machines, registered with Red Hat In
 
 Your control machine must have Ansible installed, as well as the insights-magpie role installed. Below are instructions for installing both Ansible and insights-magpie.  Your control machine _does not_ need to be a RHEL machine, and _does not_ need to be registered with Insights.
 
-You can use a single machine as both control and target.
+You can use a single machine as both control and target.  If this is the case, you can skip Installing SSH and setting up password-less login.  See special instructions below in "Add your target machines to your inventory"
 
 ## Installing SSH
 
@@ -48,6 +48,12 @@ Ansible will only allow you to control machines listed in its inventory.  By def
     echo "target.example.com ansible_user=root" >>/etc/ansible/hosts
 
 The 'ansible_user=root' is needed if you are running ansible on the control machine as a non-root user.  It tells ansible, when connecting to this machine, log in as "root", rather than logging in as the user running ansible.
+
+If your control and target are the same machine, you can avoid using or setting up ssh with:
+
+    echo "localhost ansible_user=root ansible_connection=local" >>/etc/ansible/hosts
+
+It does not hurt to always put this in your inventory. 
 
 ##### Test the connection to the target machines
 
