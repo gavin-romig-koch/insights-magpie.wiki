@@ -33,5 +33,7 @@ To install the role, run this on your control machine:
 
     ansible-galaxy install gavin-romig-koch.insights-magpie
 
-The README tab at that URL has documentation and example usage.
+The README tab at that URL has documentation and example usage.  Cut and paste the example playbook into a file on your control machine.  Create a redhat-portal-creds.yml file with _your_ Red Hat Portal creds in the format specified.  The run the 'ansible-playbook' command specified in the example, replacing 'myhost.example.com' with the hostname of your target machine (or a comma separated list of multiple target machines.
+
+The result of running the playbook should be that an Insights data collection is done from each target machine, those results will be submitted to Insights, and the rule hits provided as Ansible facts for that machine along with the reset of the results of submission.
 
