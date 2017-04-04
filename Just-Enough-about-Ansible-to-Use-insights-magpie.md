@@ -1,19 +1,17 @@
 
+The insights-magpie roll and the module and plugin it contains will collect and submit Insights data to Red Hat Insights.  It replaces the functionality of the current Insights data collector, redhat-access-insights.
+
 If you know what Red Hat Insights is and want to try out insights-magpie, but need some help with Ansible.
 
+As with any installation and use of Ansible you will have one _control_ machine, upon which you install Ansible, and one or more _managed nodes_ (that I will call _target_ machines from now on), which are managed by the control machine.  The insights-magpie role is run on a control machine, collects Insights data from one or more target machines, the data is submitted to the Insights server from the control machine.  
 
+Your target machine(s) will need to be RHEL machines registered with Red Hat Insights.  They _do not_ need to have Ansible installed.
 
+Your control machine must have Ansible installed, as well as the insights-magpie role installed.
 
-
-The insights-magpie role is run on a control machine, and collects Insights data from one or more target machines.
- 
+You can use a single machine as both control and target.
 
 ## Installing Ansible
-
-As with any installation and use of Ansible you will have one _control_ machine, upon which you install Ansible, and one or more _managed nodes_ (that I will call _target_ machines from now on), upon which you _do not_ have to install Ansible, but are managed by Ansible on the control machine.  
-
-The insights-magpie role is run on a control machine, and collects Insights data from one or more target machines.
- 
 
 ### Via Yum/DNF and EPEL on RHEL
 
@@ -27,7 +25,7 @@ The insights-magpie role is run on a control machine, and collects Insights data
 
   [Installing Ansible](http://docs.ansible.com/ansible/intro_installation.html)
 
-## Installing and Using insights-magpie
+## Installing and Using the insights-magpie role
 
 The insights-magpie roll is available here [https://galaxy.ansible.com/gavin-romig-koch/insights-magpie/](https://galaxy.ansible.com/gavin-romig-koch/insights-magpie/)
 
